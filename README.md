@@ -45,29 +45,6 @@ The system is built as a modular, multi-stage pipeline:
 - All 5 test cases passed including edge cases (empty results, missing columns, multi-attribute overlap)
 - Dashboard loaded correlation dataset of 635,662 records with sub-second query response
 
-## Project Structure
-pii_darkweb/
-├── master_pipeline.py       # Main control center
-├── master_pipeline.sh       # Shell runner
-├── pii_tool.sh              # CLI entry point
-├── pii_lookup.py            # PII search module
-├── db_manager.py            # Database connection and queries
-├── database.py              # Schema and storage logic
-├── correlation_engine/      # Identity correlation module
-├── web_dashboard.py         # Flask dashboard
-├── templates/               # HTML templates
-├── static/                  # Frontend assets (vis-network.js, Chart.js)
-├── config.py                # Environment configuration
-├── logger_config.py         # Logging setup
-├── pii_scorer.py            # Scoring logic
-├── deduplicator.py          # Deduplication
-├── rate_limiter.py          # Rate limiting for ethical crawling
-├── retry_handler.py         # Network retry logic
-├── validators.py            # Input validation
-├── data/                    # Synthetic datasets (DBS1_chunk_*.csv)
-├── logs/                    # Runtime logs
-└── output/                  # Extracted and processed results
-
 ## Security & Ethics
 - All PII stored as cryptographic hashes — raw data is never saved in plaintext
 - System tested exclusively on synthetic datasets — no real dark web data used
